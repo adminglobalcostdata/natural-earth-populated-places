@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "Natural Earth Populated Places: 7,342 cities worldwide"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 7,342 populated places from Natural Earth 1:10m (v5.1.2): names, country, admin region, coordinates, population estimates, capital and megacity flags, rank. Public domain. Embedded data, no scraping, pay per record."
+url: "https://apify.com/phonic_lily/natural-earth-populated-places"
+repository-code: "https://github.com/adminglobalcostdata/natural-earth-populated-places"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - natural

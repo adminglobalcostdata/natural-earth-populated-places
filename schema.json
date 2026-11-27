@@ -1,0 +1,109 @@
+{
+ "columns": [
+  {
+   "name": "ne_id",
+   "type": "integer",
+   "description": "Natural Earth feature identifier."
+  },
+  {
+   "name": "name",
+   "description": "Place name."
+  },
+  {
+   "name": "name_ascii",
+   "description": "Plain ASCII name."
+  },
+  {
+   "name": "name_alt",
+   "description": "Alternate name, null if none."
+  },
+  {
+   "name": "feature_class",
+   "description": "Natural Earth feature class."
+  },
+  {
+   "name": "country",
+   "description": "Country name."
+  },
+  {
+   "name": "country_iso_a2",
+   "description": "ISO 3166-1 alpha-2 code, null where Natural Earth has none."
+  },
+  {
+   "name": "country_a3",
+   "description": "Natural Earth admin-0 A3 code."
+  },
+  {
+   "name": "sovereign",
+   "description": "Sovereign state name."
+  },
+  {
+   "name": "admin1",
+   "description": "Admin-1 region name."
+  },
+  {
+   "name": "lat",
+   "type": "number",
+   "description": "Latitude, decimal degrees."
+  },
+  {
+   "name": "lon",
+   "type": "number",
+   "description": "Longitude, decimal degrees."
+  },
+  {
+   "name": "pop_max",
+   "type": "integer",
+   "description": "Maximum population estimate, null if unknown."
+  },
+  {
+   "name": "pop_min",
+   "type": "integer",
+   "description": "Minimum population estimate, null if unknown."
+  },
+  {
+   "name": "pop_other",
+   "type": "integer",
+   "description": "Other population estimate, null if unknown."
+  },
+  {
+   "name": "is_country_capital",
+   "type": "boolean",
+   "description": "True for a national capital."
+  },
+  {
+   "name": "is_world_city",
+   "type": "boolean",
+   "description": "Natural Earth world city flag."
+  },
+  {
+   "name": "is_megacity",
+   "type": "boolean",
+   "description": "Natural Earth megacity flag."
+  },
+  {
+   "name": "rank_max",
+   "type": "integer",
+   "description": "Label rank from pop_max."
+  },
+  {
+   "name": "rank_min",
+   "type": "integer",
+   "description": "Label rank from pop_min."
+  },
+  {
+   "name": "scalerank",
+   "type": "integer",
+   "description": "Natural Earth scale rank."
+  },
+  {
+   "name": "min_zoom",
+   "type": "number",
+   "description": "Suggested minimum map zoom."
+  },
+  {
+   "name": "note",
+   "description": "Natural Earth note, null if none."
+  }
+ ]
+}
