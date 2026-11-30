@@ -84,3 +84,12 @@ GitHub's *Cite this repository* button reads [`CITATION.cff`](CITATION.cff).
 
 ## Feedback
 Found an error or want a field added? Open an issue in this repository.
+
+## More open data APIs
+
+Part of the [open data APIs catalogue](https://github.com/adminglobalcostdata/open-data-apis): all datasets by theme, with free samples.
+
+Same theme:
+- [GeoNames Cities 500+: 236,971 places worldwide](https://github.com/adminglobalcostdata/geonames-cities-500)
+- [ROR Research Organizations: 146,716 institutions](https://github.com/adminglobalcostdata/ror-research-organizations)
+- [OpenAlex Institutions: 143,455 universities and labs](https://github.com/adminglobalcostdata/openalex-institutions)
